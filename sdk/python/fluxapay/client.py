@@ -9,6 +9,8 @@ import httpx
 
 from .errors import FluxaPayError, error_from_response
 from .types import (
+import utils.transport
+import utils.session
     CreatePaymentRequest,
     CreateRefundRequest,
     Payment,
